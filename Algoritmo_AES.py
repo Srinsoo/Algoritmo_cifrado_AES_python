@@ -1,5 +1,8 @@
 #Programa para cifrar mensajes con el metodo AES, mediante el uso de librerias.
 
+# Importamos la clase AES desde el modulo Crypto.Cipher (para crear los objetos de cifrado)
+# Importamos "get_random_bytes" de "Crypto.Random" para generar la clave secreta (bits aleatorios)
+# Imporatmos "base64" para convertir datos binarios en letras y numeros legibles (binario (hexadecimal) --> texto (caracteres))
 from Crypto.Cipher import AES
 from Crypto.Random import get_random_bytes
 import base64
